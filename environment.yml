@@ -1,0 +1,15 @@
+name: faiss_gpu
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.9
+  - pip
+  - faiss-gpu=1.7.4
+  - cudatoolkit=11.8
+  - numpy=1.25.2
+  - scikit-learn=1.3.2
+  - tqdm
+  - pip:
+      - torch==2.0.1  # built with CUDA 11.7
+      - transformers==4.39.3
