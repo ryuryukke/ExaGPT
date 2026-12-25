@@ -1,6 +1,6 @@
 # ExaGPT
 
-### This is the official repository for our [ACL 2026 Findings paper](https://arxiv.org/abs/2502.11336), "ExaGPT: Example-Based Machine-Generated Text Detection for Human Interpretability".
+### This is the official repository for our [ACL 2026 paper](https://arxiv.org/abs/2502.11336), "ExaGPT: Example-Based Machine-Generated Text Detection for Human Interpretability".
 
 <p align="center">
 <img width="513" height="416" alt="exagpt_image" src="assets/exagpt_image.png" />
